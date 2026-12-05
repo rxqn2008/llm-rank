@@ -146,6 +146,9 @@
     "deepseek-v4-1-flash-1017-tee",
     "minimax-m4",
     "flint-v1-1-free",
-    "solar-mini-4-5"
+    "solar-mini-4-5",
+    "tinsel-alpha",
+    "qwen4-35b-a3b",
+    "claude-mythos-5-2"
   ]
 }
