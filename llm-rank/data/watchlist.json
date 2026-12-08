@@ -150,6 +150,8 @@
     "tinsel-alpha",
     "qwen4-35b-a3b",
     "claude-mythos-5-2",
-    "gpt-5-6-cyber"
+    "gpt-5-6-cyber",
+    "qwen4-35b-a3b-tee",
+    "claude-mythos-5"
   ]
 }
