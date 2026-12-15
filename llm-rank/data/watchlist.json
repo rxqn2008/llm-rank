@@ -158,6 +158,7 @@
     "ergo-1-0-tee",
     "claude-mythos-5-1",
     "gpt-6-3-astra",
-    "deepseek-v4-1-flash-1214"
+    "deepseek-v4-1-flash-1214",
+    "toolcall-fast-free"
   ]
 }
