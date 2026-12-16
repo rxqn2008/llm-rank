@@ -159,6 +159,10 @@
     "claude-mythos-5-1",
     "gpt-6-3-astra",
     "deepseek-v4-1-flash-1214",
-    "toolcall-fast-free"
+    "toolcall-fast-free",
+    "lyria-4",
+    "juice-1",
+    "qwen3-8-flash-next",
+    "muse-ember-1-1"
   ]
 }
