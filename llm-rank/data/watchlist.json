@@ -165,6 +165,10 @@
     "qwen3-8-flash-next",
     "muse-ember-1-1",
     "mistral-5-flash",
-    "deepseek-v4-1-flash-1214-tee"
+    "deepseek-v4-1-flash-1214-tee",
+    "intellect-4",
+    "gemini-helium",
+    "mistral-5-nano",
+    "nex-ic"
   ]
 }

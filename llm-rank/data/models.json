@@ -1,13 +1,13 @@
 {
-  "snapshot": "2026-12-18",
-  "updatedAt": "2026-12-18T05:20:07.751Z",
+  "snapshot": "2026-12-19",
+  "updatedAt": "2026-12-19T05:09:36.682Z",
   "source": "openrouter",
   "sourceNote": "基于 OpenRouter 公开模型列表标注发布时间与收录新模型，热度为公开信息估算",
   "newWindowDays": 120,
   "latestRelease": {
-    "id": "mistral-5-flash",
-    "name": "Mistral 5 Flash",
-    "releasedAt": "2026-12-17"
+    "id": "intellect-4",
+    "name": "INTELLECT-4",
+    "releasedAt": "2026-12-19"
   },
   "modelCount": 48,
   "models": [
@@ -15,7 +15,7 @@
       "id": "gpt-5-1",
       "name": "GPT-5.1",
       "vendor": "OpenAI",
-      "usage": 61.7,
+      "usage": 59.8,
       "score": 92,
       "winRate": 86.4,
       "calls": 9.2,
@@ -32,14 +32,14 @@
       "summary": "综合能力最强，生态与工具链成熟，适合高端推理与复杂 Agent 任务。",
       "homepage": "https://openai.com",
       "rank": 1,
-      "share": 5.59,
+      "share": 5.66,
       "releasedAt": "2025-11-13"
     },
     {
       "id": "claude-sonnet-4-5",
       "name": "Claude Sonnet 4.5",
       "vendor": "Anthropic",
-      "usage": 33.4,
+      "usage": 32.4,
       "score": 94,
       "winRate": 84.1,
       "calls": 8.6,
@@ -56,14 +56,150 @@
       "summary": "长上下文与代码理解突出，输出风格稳健，适合文档与工程类场景。",
       "homepage": "https://anthropic.com",
       "rank": 2,
-      "share": 3.02,
+      "share": 3.06,
       "releasedAt": "2025-09-29"
+    },
+    {
+      "id": "intellect-4",
+      "name": "INTELLECT-4",
+      "vendor": "prime-intellect",
+      "usage": 27.5,
+      "score": 69.6,
+      "winRate": 20.6,
+      "calls": 2.7,
+      "context": 1024,
+      "price": 0.1,
+      "scenarios": [
+        "通用对话",
+        "超长文档",
+        "高并发低成本",
+        "企业知识库"
+      ],
+      "summary": "",
+      "homepage": "https://openrouter.ai/prime-intellect/intellect-4",
+      "rank": 3,
+      "share": 2.6,
+      "releasedAt": "2026-12-19"
+    },
+    {
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "vendor": "google",
+      "usage": 27.1,
+      "score": 69.5,
+      "winRate": 20.3,
+      "calls": 2.7,
+      "context": 1024,
+      "price": 1.5,
+      "scenarios": [
+        "通用对话",
+        "代码生成",
+        "超长文档",
+        "多模态理解",
+        "多语言翻译",
+        "企业知识库"
+      ],
+      "summary": "",
+      "homepage": "https://openrouter.ai/google/gemini-helium",
+      "rank": 4,
+      "share": 2.56,
+      "releasedAt": "2026-12-18"
+    },
+    {
+      "id": "mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "vendor": "mistralai",
+      "usage": 26.8,
+      "score": 69.4,
+      "winRate": 20.1,
+      "calls": 2.7,
+      "context": 1024,
+      "price": 0.042,
+      "scenarios": [
+        "通用对话",
+        "代码生成",
+        "超长文档",
+        "高并发低成本",
+        "多语言翻译",
+        "开源微调"
+      ],
+      "summary": "",
+      "homepage": "https://openrouter.ai/mistralai/mistral-5-nano",
+      "rank": 5,
+      "share": 2.54,
+      "releasedAt": "2026-12-17"
+    },
+    {
+      "id": "nex-ic",
+      "name": "Nex-IC",
+      "vendor": "nex-agi",
+      "usage": 26.4,
+      "score": 69.3,
+      "winRate": 19.8,
+      "calls": 2.6,
+      "context": 256,
+      "price": 0.6,
+      "scenarios": [
+        "通用对话",
+        "超长文档",
+        "高并发低成本",
+        "企业知识库"
+      ],
+      "summary": "",
+      "homepage": "https://openrouter.ai/nex-agi/nex-ic",
+      "rank": 6,
+      "share": 2.5,
+      "releasedAt": "2026-12-17"
+    },
+    {
+      "id": "daisyrose-27b",
+      "name": "DaisyRose 27B",
+      "vendor": "radixark",
+      "usage": 26.1,
+      "score": 69.1,
+      "winRate": 19.6,
+      "calls": 2.6,
+      "context": 256,
+      "price": 0.2,
+      "scenarios": [
+        "通用对话",
+        "超长文档",
+        "高并发低成本",
+        "企业知识库"
+      ],
+      "summary": "",
+      "homepage": "https://openrouter.ai/radixark/daisyrose-27b",
+      "rank": 7,
+      "share": 2.47,
+      "releasedAt": "2026-11-21"
+    },
+    {
+      "id": "gpt-6-2-astra-pro",
+      "name": "GPT-6.2 Astra Pro",
+      "vendor": "openai",
+      "usage": 25.7,
+      "score": 69,
+      "winRate": 19.3,
+      "calls": 2.6,
+      "context": 1025,
+      "price": 8,
+      "scenarios": [
+        "通用对话",
+        "代码生成",
+        "超长文档",
+        "多模态理解"
+      ],
+      "summary": "",
+      "homepage": "https://openrouter.ai/openai/gpt-6.2-astra-pro",
+      "rank": 8,
+      "share": 2.43,
+      "releasedAt": "2026-11-17"
     },
     {
       "id": "mistral-5-flash",
       "name": "Mistral 5 Flash",
       "vendor": "mistralai",
-      "usage": 28.3,
+      "usage": 25.4,
       "score": 69.9,
       "winRate": 21.3,
       "calls": 2.8,
@@ -79,15 +215,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/mistralai/mistral-5-flash",
-      "rank": 3,
-      "share": 2.56,
+      "rank": 9,
+      "share": 2.4,
       "releasedAt": "2026-12-17"
     },
     {
       "id": "deepseek-v4-1-flash-1214-tee",
       "name": "DeepSeek V4.1 Flash 1214 (TEE)",
       "vendor": "deepseek",
-      "usage": 28,
+      "usage": 25,
       "score": 69.8,
       "winRate": 21,
       "calls": 2.8,
@@ -103,15 +239,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
-      "rank": 4,
-      "share": 2.53,
+      "rank": 10,
+      "share": 2.36,
       "releasedAt": "2026-12-14"
     },
     {
       "id": "ergo-1-0-tee",
       "name": "Amazon Ergo (TEE)",
       "vendor": "amazon",
-      "usage": 27.6,
+      "usage": 24.7,
       "score": 69.7,
       "winRate": 20.7,
       "calls": 2.8,
@@ -125,15 +261,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/amazon/ergo-1.0:tee",
-      "rank": 5,
-      "share": 2.5,
+      "rank": 11,
+      "share": 2.34,
       "releasedAt": "2026-12-01"
     },
     {
       "id": "gpt-6-2-sol-pro",
       "name": "GPT-6.2 Sol Pro",
       "vendor": "openai",
-      "usage": 27.3,
+      "usage": 24.3,
       "score": 69.6,
       "winRate": 20.5,
       "calls": 2.7,
@@ -147,15 +283,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/openai/gpt-6.2-sol-pro",
-      "rank": 6,
-      "share": 2.47,
+      "rank": 12,
+      "share": 2.3,
       "releasedAt": "2026-11-17"
     },
     {
       "id": "ling-3-2-flash",
       "name": "Ling 3.2 Flash",
       "vendor": "inclusionai",
-      "usage": 26.9,
+      "usage": 24,
       "score": 69.4,
       "winRate": 20.2,
       "calls": 2.7,
@@ -169,15 +305,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/inclusionai/ling-3.2-flash",
-      "rank": 7,
-      "share": 2.43,
+      "rank": 13,
+      "share": 2.27,
       "releasedAt": "2026-11-13"
     },
     {
       "id": "hy4",
       "name": "Hy4",
       "vendor": "tencent",
-      "usage": 26.6,
+      "usage": 23.6,
       "score": 69.3,
       "winRate": 19.9,
       "calls": 2.7,
@@ -191,15 +327,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/tencent/hy4",
-      "rank": 8,
-      "share": 2.41,
+      "rank": 14,
+      "share": 2.23,
       "releasedAt": "2026-11-04"
     },
     {
       "id": "qwen4-35b-a3b-tee",
       "name": "Qwen4 35B A3B (TEE)",
       "vendor": "qwen",
-      "usage": 26.2,
+      "usage": 23.3,
       "score": 69.9,
       "winRate": 21.1,
       "calls": 2.8,
@@ -215,15 +351,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
-      "rank": 9,
-      "share": 2.37,
+      "rank": 15,
+      "share": 2.2,
       "releasedAt": "2026-12-04"
     },
     {
       "id": "lingsante-3-1-air-vl",
       "name": "LingSante 3.1 Air VL",
       "vendor": "inclusionai",
-      "usage": 25.9,
+      "usage": 22.9,
       "score": 69.7,
       "winRate": 20.9,
       "calls": 2.8,
@@ -237,15 +373,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl",
-      "rank": 10,
-      "share": 2.34,
+      "rank": 16,
+      "share": 2.17,
       "releasedAt": "2026-11-26"
     },
     {
       "id": "gpt-6-2-astra",
       "name": "GPT-6.2 Astra",
       "vendor": "openai",
-      "usage": 25.5,
+      "usage": 22.6,
       "score": 69.6,
       "winRate": 20.6,
       "calls": 2.7,
@@ -259,15 +395,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/openai/gpt-6.2-astra",
-      "rank": 11,
-      "share": 2.31,
+      "rank": 17,
+      "share": 2.14,
       "releasedAt": "2026-11-17"
     },
     {
       "id": "gemini-4-carbon",
       "name": "Gemini 4 Carbon",
       "vendor": "google",
-      "usage": 25.2,
+      "usage": 22.2,
       "score": 69.5,
       "winRate": 20.3,
       "calls": 2.7,
@@ -282,15 +418,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/google/gemini-4-carbon",
-      "rank": 12,
-      "share": 2.28,
+      "rank": 18,
+      "share": 2.1,
       "releasedAt": "2026-11-10"
     },
     {
       "id": "lfm-3-1-7b",
       "name": "LFM3-1.7B",
       "vendor": "liquid",
-      "usage": 24.8,
+      "usage": 21.9,
       "score": 69.4,
       "winRate": 20.1,
       "calls": 2.7,
@@ -304,15 +440,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/liquid/lfm-3-1.7b",
-      "rank": 13,
-      "share": 2.24,
+      "rank": 19,
+      "share": 2.07,
       "releasedAt": "2026-11-06"
     },
     {
       "id": "auto-code",
       "name": "Auto Code",
       "vendor": "openrouter",
-      "usage": 24.5,
+      "usage": 21.5,
       "score": 69.2,
       "winRate": 19.8,
       "calls": 2.6,
@@ -327,15 +463,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/openrouter/auto-code",
-      "rank": 14,
-      "share": 2.22,
+      "rank": 20,
+      "share": 2.03,
       "releasedAt": "2026-11-05"
     },
     {
       "id": "lyria-4",
       "name": "Lyria 4",
       "vendor": "google",
-      "usage": 24.1,
+      "usage": 21.2,
       "score": 69.8,
       "winRate": 21.1,
       "calls": 2.8,
@@ -349,15 +485,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/google/lyria-4",
-      "rank": 15,
-      "share": 2.18,
+      "rank": 21,
+      "share": 2.01,
       "releasedAt": "2026-12-15"
     },
     {
       "id": "juice-1",
       "name": "Juice 1",
       "vendor": "juice",
-      "usage": 23.8,
+      "usage": 20.8,
       "score": 69.7,
       "winRate": 20.8,
       "calls": 2.8,
@@ -370,15 +506,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/juice/juice-1",
-      "rank": 16,
-      "share": 2.15,
+      "rank": 22,
+      "share": 1.97,
       "releasedAt": "2026-12-15"
     },
     {
       "id": "qwen3-8-flash-next",
       "name": "Qwen3.8 Flash Next",
       "vendor": "qwen",
-      "usage": 23.4,
+      "usage": 20.5,
       "score": 69.6,
       "winRate": 20.6,
       "calls": 2.7,
@@ -394,15 +530,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/qwen/qwen3.8-flash-next",
-      "rank": 17,
-      "share": 2.12,
+      "rank": 23,
+      "share": 1.94,
       "releasedAt": "2026-12-15"
     },
     {
       "id": "muse-ember-1-1",
       "name": "Muse Ember 1.1",
       "vendor": "meta",
-      "usage": 23.1,
+      "usage": 20.1,
       "score": 69.5,
       "winRate": 20.3,
       "calls": 2.7,
@@ -416,15 +552,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/meta/muse-ember-1.1",
-      "rank": 18,
-      "share": 2.09,
+      "rank": 24,
+      "share": 1.9,
       "releasedAt": "2026-12-08"
     },
     {
       "id": "ernie-light-dt-1-0-intl",
       "name": "ERNIE-Light-DT-1.0",
       "vendor": "baidu",
-      "usage": 22.7,
+      "usage": 19.8,
       "score": 69.3,
       "winRate": 20,
       "calls": 2.7,
@@ -437,15 +573,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/baidu/ernie-light-dt-1.0-intl",
-      "rank": 19,
-      "share": 2.05,
+      "rank": 25,
+      "share": 1.87,
       "releasedAt": "2026-11-10"
     },
     {
       "id": "claude-fable-5-2",
       "name": "Claude Fable 5.2",
       "vendor": "anthropic",
-      "usage": 22.4,
+      "usage": 19.4,
       "score": 69.2,
       "winRate": 19.8,
       "calls": 2.6,
@@ -459,15 +595,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/anthropic/claude-fable-5.2",
-      "rank": 20,
-      "share": 2.03,
+      "rank": 26,
+      "share": 1.84,
       "releasedAt": "2026-11-09"
     },
     {
       "id": "toolcall-fast-free",
       "name": "Toolcall Fast (free)",
       "vendor": "scaledown",
-      "usage": 22,
+      "usage": 19.1,
       "score": 69.9,
       "winRate": 21.2,
       "calls": 2.8,
@@ -480,15 +616,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/scaledown/toolcall-fast:free",
-      "rank": 21,
-      "share": 1.99,
+      "rank": 27,
+      "share": 1.81,
       "releasedAt": "2026-12-15"
     },
     {
       "id": "solar-pro-4-contributor",
       "name": "Solar Pro 4 Contributor",
       "vendor": "upstage",
-      "usage": 21.7,
+      "usage": 18.7,
       "score": 69.8,
       "winRate": 20.9,
       "calls": 2.8,
@@ -502,15 +638,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/upstage/solar-pro-4-contributor",
-      "rank": 22,
-      "share": 1.96,
+      "rank": 28,
+      "share": 1.77,
       "releasedAt": "2026-11-24"
     },
     {
       "id": "hy4-flash",
       "name": "Hy4 flash",
       "vendor": "tencent",
-      "usage": 21.3,
+      "usage": 18.4,
       "score": 69.6,
       "winRate": 20.7,
       "calls": 2.8,
@@ -524,15 +660,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/tencent/hy4-flash",
-      "rank": 23,
-      "share": 1.93,
+      "rank": 29,
+      "share": 1.74,
       "releasedAt": "2026-11-16"
     },
     {
       "id": "muse-ember",
       "name": "Muse Ember",
       "vendor": "meta",
-      "usage": 21,
+      "usage": 18,
       "score": 69.5,
       "winRate": 20.4,
       "calls": 2.7,
@@ -546,15 +682,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/meta/muse-ember",
-      "rank": 24,
-      "share": 1.9,
+      "rank": 30,
+      "share": 1.7,
       "releasedAt": "2026-11-09"
     },
     {
       "id": "midm-k-3-0-pro",
       "name": "Mi:dm K 3.0 Pro",
       "vendor": "kt",
-      "usage": 20.6,
+      "usage": 17.7,
       "score": 69.4,
       "winRate": 20.1,
       "calls": 2.7,
@@ -568,15 +704,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/kt/midm-k-3.0-pro",
-      "rank": 25,
-      "share": 1.86,
+      "rank": 31,
+      "share": 1.67,
       "releasedAt": "2026-11-05"
     },
     {
       "id": "glm-5-3-flashx-legal",
       "name": "GLM 5.3 FlashX Legal",
       "vendor": "z-ai",
-      "usage": 20.3,
+      "usage": 17.3,
       "score": 69.3,
       "winRate": 19.9,
       "calls": 2.6,
@@ -592,15 +728,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal",
-      "rank": 26,
-      "share": 1.84,
+      "rank": 32,
+      "share": 1.64,
       "releasedAt": "2026-11-02"
     },
     {
       "id": "deepseek-v4-1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "deepseek",
-      "usage": 19.9,
+      "usage": 17,
       "score": 70,
       "winRate": 21.4,
       "calls": 2.9,
@@ -616,15 +752,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "rank": 27,
-      "share": 1.8,
+      "rank": 33,
+      "share": 1.61,
       "releasedAt": "2026-12-14"
     },
     {
       "id": "qwen4-35b-a3b",
       "name": "Qwen4 35B A3B",
       "vendor": "qwen",
-      "usage": 19.6,
+      "usage": 16.6,
       "score": 69.9,
       "winRate": 21.1,
       "calls": 2.8,
@@ -640,15 +776,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-      "rank": 28,
-      "share": 1.77,
+      "rank": 34,
+      "share": 1.57,
       "releasedAt": "2026-12-04"
     },
     {
       "id": "mimo-v2-6-flash-mopd",
       "name": "MiMo-V2.6-Flash-MOPD",
       "vendor": "xiaomi",
-      "usage": 19.2,
+      "usage": 16.3,
       "score": 69.7,
       "winRate": 20.9,
       "calls": 2.8,
@@ -662,15 +798,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
-      "rank": 29,
-      "share": 1.74,
+      "rank": 35,
+      "share": 1.54,
       "releasedAt": "2026-11-23"
     },
     {
       "id": "claude-mythos-5-2",
       "name": "Claude Mythos 5.2",
       "vendor": "anthropic",
-      "usage": 18.9,
+      "usage": 15.9,
       "score": 69.6,
       "winRate": 20.6,
       "calls": 2.7,
@@ -684,15 +820,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/anthropic/claude-mythos-5.2",
-      "rank": 30,
-      "share": 1.71,
+      "rank": 36,
+      "share": 1.5,
       "releasedAt": "2026-11-09"
     },
     {
       "id": "gemini-omni-1-1-flash",
       "name": "Gemini Omni 1.1 Flash",
       "vendor": "google",
-      "usage": 18.5,
+      "usage": 15.6,
       "score": 69.5,
       "winRate": 20.3,
       "calls": 2.7,
@@ -707,15 +843,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/google/gemini-omni-1.1-flash",
-      "rank": 31,
-      "share": 1.67,
+      "rank": 37,
+      "share": 1.48,
       "releasedAt": "2026-11-04"
     },
     {
       "id": "motif-3",
       "name": "Motif 3",
       "vendor": "motif-technologies",
-      "usage": 18.2,
+      "usage": 15.2,
       "score": 69.4,
       "winRate": 20.1,
       "calls": 2.7,
@@ -729,15 +865,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/motif-technologies/motif-3",
-      "rank": 32,
-      "share": 1.65,
+      "rank": 38,
+      "share": 1.44,
       "releasedAt": "2026-11-02"
     },
     {
       "id": "minimax-m4",
       "name": "MiniMax M4",
       "vendor": "minimax",
-      "usage": 17.8,
+      "usage": 14.9,
       "score": 69.7,
       "winRate": 20.8,
       "calls": 2.8,
@@ -751,15 +887,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/minimax/minimax-m4",
-      "rank": 33,
-      "share": 1.61,
+      "rank": 39,
+      "share": 1.41,
       "releasedAt": "2026-12-03"
     },
     {
       "id": "flint-v1-1-free",
       "name": "Flint 1.1 (free)",
       "vendor": "recursive",
-      "usage": 17.5,
+      "usage": 14.5,
       "score": 69.5,
       "winRate": 20.3,
       "calls": 2.7,
@@ -773,15 +909,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/recursive/flint-v1.1:free",
-      "rank": 34,
-      "share": 1.58,
+      "rank": 40,
+      "share": 1.37,
       "releasedAt": "2026-12-02"
     },
     {
       "id": "solar-mini-4-5",
       "name": "Solar Mini 4.5",
       "vendor": "upstage",
-      "usage": 17.1,
+      "usage": 14.2,
       "score": 69.3,
       "winRate": 20,
       "calls": 2.7,
@@ -795,15 +931,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/upstage/solar-mini-4-5",
-      "rank": 35,
-      "share": 1.55,
+      "rank": 41,
+      "share": 1.34,
       "releasedAt": "2026-11-24"
     },
     {
       "id": "qwen4-max",
       "name": "Qwen4 Max",
       "vendor": "qwen",
-      "usage": 16.8,
+      "usage": 13.8,
       "score": 69.2,
       "winRate": 19.7,
       "calls": 2.6,
@@ -819,15 +955,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/qwen/qwen4-max",
-      "rank": 36,
-      "share": 1.52,
+      "rank": 42,
+      "share": 1.31,
       "releasedAt": "2026-11-16"
     },
     {
       "id": "lfm-3-1-7b-free",
       "name": "LFM3-1.7B (free)",
       "vendor": "liquid",
-      "usage": 16.4,
+      "usage": 13.5,
       "score": 69.1,
       "winRate": 19.5,
       "calls": 2.6,
@@ -841,15 +977,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
-      "rank": 37,
-      "share": 1.48,
+      "rank": 43,
+      "share": 1.28,
       "releasedAt": "2026-11-06"
     },
     {
       "id": "gemini-omni-1-2-flash",
       "name": "Gemini Omni 1.2 Flash",
       "vendor": "google",
-      "usage": 16.1,
+      "usage": 13.1,
       "score": 69,
       "winRate": 19.2,
       "calls": 2.6,
@@ -864,15 +1000,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/google/gemini-omni-1.2-flash",
-      "rank": 38,
-      "share": 1.46,
+      "rank": 44,
+      "share": 1.24,
       "releasedAt": "2026-11-05"
     },
     {
       "id": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vendor": "openai",
-      "usage": 15.7,
+      "usage": 12.8,
       "score": 69.8,
       "winRate": 21.1,
       "calls": 2.8,
@@ -886,15 +1022,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/openai/gpt-6.3-astra",
-      "rank": 39,
-      "share": 1.42,
+      "rank": 45,
+      "share": 1.21,
       "releasedAt": "2026-12-11"
     },
     {
       "id": "glm-5-4",
       "name": "GLM 5.4",
       "vendor": "z-ai",
-      "usage": 15.4,
+      "usage": 12.4,
       "score": 69.5,
       "winRate": 20.3,
       "calls": 2.7,
@@ -910,15 +1046,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/z-ai/glm-5.4",
-      "rank": 40,
-      "share": 1.39,
+      "rank": 46,
+      "share": 1.17,
       "releasedAt": "2026-12-02"
     },
     {
       "id": "ergo-1-0",
       "name": "Amazon Ergo",
       "vendor": "amazon",
-      "usage": 15,
+      "usage": 12.1,
       "score": 69.3,
       "winRate": 20,
       "calls": 2.7,
@@ -932,15 +1068,15 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/amazon/ergo-1.0",
-      "rank": 41,
-      "share": 1.36,
+      "rank": 47,
+      "share": 1.14,
       "releasedAt": "2026-12-01"
     },
     {
       "id": "gemini-4-hydrogen",
       "name": "Gemini 4 Hydrogen",
       "vendor": "google",
-      "usage": 14.7,
+      "usage": 11.7,
       "score": 69.2,
       "winRate": 19.8,
       "calls": 2.6,
@@ -956,343 +1092,12 @@
       ],
       "summary": "",
       "homepage": "https://openrouter.ai/google/gemini-4-hydrogen",
-      "rank": 42,
-      "share": 1.33,
-      "releasedAt": "2026-11-12"
-    },
-    {
-      "id": "auto",
-      "name": "Auto Router",
-      "vendor": "openrouter",
-      "usage": 14.3,
-      "score": 69.1,
-      "winRate": 19.5,
-      "calls": 2.6,
-      "context": 1953,
-      "price": -1000000,
-      "scenarios": [
-        "通用对话",
-        "超长文档",
-        "高并发低成本",
-        "企业知识库"
-      ],
-      "summary": "",
-      "homepage": "https://openrouter.ai/openrouter/auto",
-      "rank": 43,
-      "share": 1.29,
-      "releasedAt": "2026-11-05"
-    },
-    {
-      "id": "deepseek-v4-1-flash-1017-tee",
-      "name": "DeepSeek V4.1 Flash 1017 (TEE)",
-      "vendor": "deepseek",
-      "usage": 14,
-      "score": 69,
-      "winRate": 19.2,
-      "calls": 2.6,
-      "context": 1024,
-      "price": 0.3,
-      "scenarios": [
-        "通用对话",
-        "代码生成",
-        "超长文档",
-        "高并发低成本",
-        "开源微调",
-        "企业知识库"
-      ],
-      "summary": "",
-      "homepage": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee",
-      "rank": 44,
-      "share": 1.27,
-      "releasedAt": "2026-10-17"
-    },
-    {
-      "id": "toolcall-free",
-      "name": "Toolcall (free)",
-      "vendor": "scaledown",
-      "usage": 13.6,
-      "score": 70.4,
-      "winRate": 22.3,
-      "calls": 3,
-      "context": 977,
-      "price": 0,
-      "scenarios": [
-        "通用对话",
-        "超长文档",
-        "高并发低成本",
-        "企业知识库"
-      ],
-      "summary": "",
-      "homepage": "https://openrouter.ai/scaledown/toolcall:free",
-      "rank": 45,
-      "share": 1.23,
-      "releasedAt": "2026-12-01"
-    },
-    {
-      "id": "step-5",
-      "name": "Step 5",
-      "vendor": "stepfun",
-      "usage": 13.3,
-      "score": 69.9,
-      "winRate": 21.3,
-      "calls": 2.8,
-      "context": 1024,
-      "price": 1,
-      "scenarios": [
-        "通用对话",
-        "超长文档",
-        "高并发低成本",
-        "企业知识库"
-      ],
-      "summary": "",
-      "homepage": "https://openrouter.ai/stepfun/step-5",
-      "rank": 46,
-      "share": 1.2,
-      "releasedAt": "2026-11-30"
-    },
-    {
-      "id": "ling-3-2-air",
-      "name": "Ling 3.2 Air",
-      "vendor": "inclusionai",
-      "usage": 12.9,
-      "score": 69.8,
-      "winRate": 21,
-      "calls": 2.8,
-      "context": 256,
-      "price": 0.5,
-      "scenarios": [
-        "通用对话",
-        "超长文档",
-        "高并发低成本",
-        "企业知识库"
-      ],
-      "summary": "",
-      "homepage": "https://openrouter.ai/inclusionai/ling-3.2-air",
-      "rank": 47,
-      "share": 1.17,
-      "releasedAt": "2026-11-25"
-    },
-    {
-      "id": "gpt-6-2-sol",
-      "name": "GPT-6.2 Sol",
-      "vendor": "openai",
-      "usage": 12.6,
-      "score": 69.7,
-      "winRate": 20.8,
-      "calls": 2.8,
-      "context": 1025,
-      "price": 2,
-      "scenarios": [
-        "通用对话",
-        "代码生成",
-        "超长文档",
-        "多模态理解"
-      ],
-      "summary": "",
-      "homepage": "https://openrouter.ai/openai/gpt-6.2-sol",
       "rank": 48,
-      "share": 1.14,
-      "releasedAt": "2026-11-17"
+      "share": 1.11,
+      "releasedAt": "2026-11-12"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "usage": [
-        {
-          "id": "gpt-5-1",
-          "heat": 65
-        },
-        {
-          "id": "claude-sonnet-4-5",
-          "heat": 43.6
-        },
-        {
-          "id": "gpt-6-2-astra-pro",
-          "heat": 30
-        },
-        {
-          "id": "muse-ember",
-          "heat": 29.6
-        },
-        {
-          "id": "pareto-26-9",
-          "heat": 29.3
-        },
-        {
-          "id": "lfm-2-5-24b-a2b",
-          "heat": 28.9
-        },
-        {
-          "id": "jev-router",
-          "heat": 28.6
-        },
-        {
-          "id": "qwen3-8-max-prime",
-          "heat": 28.2
-        },
-        {
-          "id": "hy4-flash",
-          "heat": 27.9
-        },
-        {
-          "id": "lfm-3-1-7b-free",
-          "heat": 27.5
-        },
-        {
-          "id": "kimi-k3-1-pro",
-          "heat": 27.2
-        },
-        {
-          "id": "nemotron-3-5-super-vl-free",
-          "heat": 26.8
-        },
-        {
-          "id": "claude-sonnet-5-5",
-          "heat": 26.5
-        },
-        {
-          "id": "perceptron-mk1-5",
-          "heat": 26.1
-        },
-        {
-          "id": "qwen4-max",
-          "heat": 25.8
-        },
-        {
-          "id": "gemini-nano-banana-2-1",
-          "heat": 25.4
-        },
-        {
-          "id": "mistral-large-4-0",
-          "heat": 25.1
-        },
-        {
-          "id": "gpt-6-1-sol",
-          "heat": 24.7
-        },
-        {
-          "id": "ember-1",
-          "heat": 24.4
-        },
-        {
-          "id": "glm-5-3-prime",
-          "heat": 24
-        },
-        {
-          "id": "lfm-3-1-7b",
-          "heat": 23.7
-        },
-        {
-          "id": "auto-code",
-          "heat": 23.3
-        },
-        {
-          "id": "gemini-omni-1-1-flash",
-          "heat": 23
-        },
-        {
-          "id": "deepseek-v4-1-flash-1017",
-          "heat": 22.6
-        },
-        {
-          "id": "nemotron-3-5-super-vl",
-          "heat": 22.3
-        },
-        {
-          "id": "ling-3-1-flash",
-          "heat": 21.9
-        },
-        {
-          "id": "ling-3-2-flash-free",
-          "heat": 21.6
-        },
-        {
-          "id": "gemini-omni-1-2-flash",
-          "heat": 21.2
-        },
-        {
-          "id": "beam-1-0-501b-a23b",
-          "heat": 20.9
-        },
-        {
-          "id": "pareto-26-10",
-          "heat": 20.5
-        },
-        {
-          "id": "extract",
-          "heat": 20.2
-        },
-        {
-          "id": "claude-haiku-5-5",
-          "heat": 19.8
-        },
-        {
-          "id": "gemini-2-5-pro",
-          "heat": 19.5
-        },
-        {
-          "id": "gemini-4-hydrogen",
-          "heat": 19.1
-        },
-        {
-          "id": "auto",
-          "heat": 18.8
-        },
-        {
-          "id": "hy4",
-          "heat": 18.4
-        },
-        {
-          "id": "particle-1-free",
-          "heat": 18.1
-        },
-        {
-          "id": "minimax-m3-1-flash",
-          "heat": 17.7
-        },
-        {
-          "id": "glimpse",
-          "heat": 17.4
-        },
-        {
-          "id": "summarize",
-          "heat": 17
-        },
-        {
-          "id": "particle-1",
-          "heat": 16.7
-        },
-        {
-          "id": "gpt-6-1-terra",
-          "heat": 16.3
-        },
-        {
-          "id": "flint-v1-0-free",
-          "heat": 16
-        },
-        {
-          "id": "moondream3-1-9b-a2b",
-          "heat": 15.6
-        },
-        {
-          "id": "muse-spark-open",
-          "heat": 15.3
-        },
-        {
-          "id": "gemini-4-argon",
-          "heat": 14.9
-        },
-        {
-          "id": "ernie-light-dt-1-0-intl",
-          "heat": 14.6
-        },
-        {
-          "id": "gemini-4-carbon",
-          "heat": 14.2
-        }
-      ]
-    },
     {
       "date": "2026-11-19",
       "usage": [
@@ -7003,6 +6808,203 @@
         {
           "id": "gpt-6-2-sol",
           "heat": 12.6
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "usage": [
+        {
+          "id": "gpt-5-1",
+          "heat": 59.8
+        },
+        {
+          "id": "claude-sonnet-4-5",
+          "heat": 32.4
+        },
+        {
+          "id": "intellect-4",
+          "heat": 27.5
+        },
+        {
+          "id": "gemini-helium",
+          "heat": 27.1
+        },
+        {
+          "id": "mistral-5-nano",
+          "heat": 26.8
+        },
+        {
+          "id": "nex-ic",
+          "heat": 26.4
+        },
+        {
+          "id": "daisyrose-27b",
+          "heat": 26.1
+        },
+        {
+          "id": "gpt-6-2-astra-pro",
+          "heat": 25.7
+        },
+        {
+          "id": "mistral-5-flash",
+          "heat": 25.4
+        },
+        {
+          "id": "deepseek-v4-1-flash-1214-tee",
+          "heat": 25
+        },
+        {
+          "id": "ergo-1-0-tee",
+          "heat": 24.7
+        },
+        {
+          "id": "gpt-6-2-sol-pro",
+          "heat": 24.3
+        },
+        {
+          "id": "ling-3-2-flash",
+          "heat": 24
+        },
+        {
+          "id": "hy4",
+          "heat": 23.6
+        },
+        {
+          "id": "qwen4-35b-a3b-tee",
+          "heat": 23.3
+        },
+        {
+          "id": "lingsante-3-1-air-vl",
+          "heat": 22.9
+        },
+        {
+          "id": "gpt-6-2-astra",
+          "heat": 22.6
+        },
+        {
+          "id": "gemini-4-carbon",
+          "heat": 22.2
+        },
+        {
+          "id": "lfm-3-1-7b",
+          "heat": 21.9
+        },
+        {
+          "id": "auto-code",
+          "heat": 21.5
+        },
+        {
+          "id": "lyria-4",
+          "heat": 21.2
+        },
+        {
+          "id": "juice-1",
+          "heat": 20.8
+        },
+        {
+          "id": "qwen3-8-flash-next",
+          "heat": 20.5
+        },
+        {
+          "id": "muse-ember-1-1",
+          "heat": 20.1
+        },
+        {
+          "id": "ernie-light-dt-1-0-intl",
+          "heat": 19.8
+        },
+        {
+          "id": "claude-fable-5-2",
+          "heat": 19.4
+        },
+        {
+          "id": "toolcall-fast-free",
+          "heat": 19.1
+        },
+        {
+          "id": "solar-pro-4-contributor",
+          "heat": 18.7
+        },
+        {
+          "id": "hy4-flash",
+          "heat": 18.4
+        },
+        {
+          "id": "muse-ember",
+          "heat": 18
+        },
+        {
+          "id": "midm-k-3-0-pro",
+          "heat": 17.7
+        },
+        {
+          "id": "glm-5-3-flashx-legal",
+          "heat": 17.3
+        },
+        {
+          "id": "deepseek-v4-1-flash-1214",
+          "heat": 17
+        },
+        {
+          "id": "qwen4-35b-a3b",
+          "heat": 16.6
+        },
+        {
+          "id": "mimo-v2-6-flash-mopd",
+          "heat": 16.3
+        },
+        {
+          "id": "claude-mythos-5-2",
+          "heat": 15.9
+        },
+        {
+          "id": "gemini-omni-1-1-flash",
+          "heat": 15.6
+        },
+        {
+          "id": "motif-3",
+          "heat": 15.2
+        },
+        {
+          "id": "minimax-m4",
+          "heat": 14.9
+        },
+        {
+          "id": "flint-v1-1-free",
+          "heat": 14.5
+        },
+        {
+          "id": "solar-mini-4-5",
+          "heat": 14.2
+        },
+        {
+          "id": "qwen4-max",
+          "heat": 13.8
+        },
+        {
+          "id": "lfm-3-1-7b-free",
+          "heat": 13.5
+        },
+        {
+          "id": "gemini-omni-1-2-flash",
+          "heat": 13.1
+        },
+        {
+          "id": "gpt-6-3-astra",
+          "heat": 12.8
+        },
+        {
+          "id": "glm-5-4",
+          "heat": 12.4
+        },
+        {
+          "id": "ergo-1-0",
+          "heat": 12.1
+        },
+        {
+          "id": "gemini-4-hydrogen",
+          "heat": 11.7
         }
       ]
     }
