@@ -171,6 +171,9 @@
     "mistral-5-nano",
     "nex-ic",
     "intellect-4-free",
-    "muse-glimmer-1-5"
+    "muse-glimmer-1-5",
+    "gpt-6-2-cyber",
+    "claude-opus-5-6",
+    "subq-savant-1-5"
   ]
 }
