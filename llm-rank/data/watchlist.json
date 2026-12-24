@@ -175,6 +175,8 @@
     "gpt-6-2-cyber",
     "claude-opus-5-6",
     "subq-savant-1-5",
-    "claude-sonnet-5-6"
+    "claude-sonnet-5-6",
+    "hy4-1-flash",
+    "toolcall-fast"
   ]
 }
