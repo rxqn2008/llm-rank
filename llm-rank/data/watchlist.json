@@ -177,6 +177,8 @@
     "subq-savant-1-5",
     "claude-sonnet-5-6",
     "hy4-1-flash",
-    "toolcall-fast"
+    "toolcall-fast",
+    "kimi-k3-2-flash",
+    "hy4-1-flash-tee"
   ]
 }
