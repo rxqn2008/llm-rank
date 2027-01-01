@@ -180,6 +180,7 @@
     "toolcall-fast",
     "kimi-k3-2-flash",
     "hy4-1-flash-tee",
-    "muse-glimmer-1-5-tee"
+    "muse-glimmer-1-5-tee",
+    "glm-5-4-tee"
   ]
 }
